@@ -61,6 +61,6 @@ Las pruebas están organizadas de manera similar a la estructura principal de la
 
 El proyecto utiliza el flujo de trabajo de Gitflow, usando dos ramas principales para la gestión del desarrollo:
 
-- **Main**: La rama principal que contiene el código en producción. [Ver rama Main](https://github.com/lordmkichavi-andes/LogiSys/tree/main)
-- **Develop**: La rama de desarrollo donde se estan las nuevas características antes de ser desplegadas a producción. [Ver rama Develop](https://github.com/lordmkichavi-andes/LogiSys/tree/develop)
+- **main**: La rama principal que contiene el código en producción. [Ver rama Main](https://github.com/lordmkichavi-andes/LogiSys/tree/main)
+- **develop**: La rama de desarrollo donde se estan las nuevas características antes de ser desplegadas a producción. [Ver rama Develop](https://github.com/lordmkichavi-andes/LogiSys/tree/develop)
 
