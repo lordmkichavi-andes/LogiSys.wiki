@@ -1,6 +1,6 @@
 # Wiki del Backend de LogiSys
 
-Documentación del proyecto de Backend de LogiSys. Esta guía sirve como una visión general completa de la estructura y los componentes de la aplicación. El proyecto está organizado utilizando una arquitectura modular.
+Documentación del proyecto de Backend de LogiSys. Esta guía sirve como visión de la estructura y los componentes de la aplicación. El proyecto está organizado utilizando una arquitectura modular.
 
 ## Visión General de la Estructura del Proyecto
 
